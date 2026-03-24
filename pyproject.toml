@@ -1,0 +1,12 @@
+[project]
+name = "tallercnn"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "kagglehub>=1.0.0",
+    "tensorflow>=2.13.0",
+    "matplotlib>=3.7.0",
+    "numpy>=1.24.0",
+]
